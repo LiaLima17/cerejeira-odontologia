@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { clinica } from "@/lib/data/clinica";
-import { Flor, IconeWhats } from "@/components/ui/Flor";
+import { IconeWhats } from "@/components/ui/Flor";
 
 export default function Header() {
   return (
@@ -12,7 +12,7 @@ export default function Header() {
       <header className="header">
         <div className="header-inner">
           <Link href="/" className="logo" aria-label="Cerejeira Odontologia Humanizada">
-            <Flor tamanho={42} />
+            <span className="logo-icone"><img src="/icons/flor-cerejeira.png" alt="" width="44" height="44" /></span>
             <span>
               <span className="logo-nome">Cerejeira</span>
               <span className="logo-sub" style={{ display: "block" }}>

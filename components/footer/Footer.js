@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { clinica } from "@/lib/data/clinica";
 import { tratamentos } from "@/lib/data/tratamentos";
-import { Flor } from "@/components/ui/Flor";
 
 export default function Footer() {
   return (
@@ -10,7 +9,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div>
             <div className="logo" style={{ marginBottom: 16 }}>
-              <Flor tamanho={40} cor="#EFA8BC" centro="#2B211F" />
+              <span className="logo-icone logo-icone-footer"><img src="/icons/flor-cerejeira-clara.png" alt="" width="46" height="46" /></span>
               <span>
                 <span className="logo-nome" style={{ color: "#fff" }}>Cerejeira</span>
                 <span className="logo-sub" style={{ display: "block", color: "#EFA8BC" }}>
