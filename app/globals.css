@@ -1,0 +1,151 @@
+:root{
+  --rosa:#EFA8BC; --rosa-profundo:#C96F84; --rosa-escuro:#A94F66;
+  --bege:#F7E8DC; --bege-claro:#FBF3EA; --marrom:#2B211F; --branco:#FFFFFF;
+  --texto:#4A3A36; --linha:#EBD8CC;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  color:var(--texto); background:var(--bege-claro); line-height:1.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='%23EFA8BC' fill-opacity='0.10'%3E%3Cpath d='M60 38c6 10 6 20 0 30-6-10-6-20 0-30z'/%3E%3Cpath d='M86 58c-10 6-20 6-30 0 10-6 20-6 30 0z'/%3E%3Cpath d='M60 84c-6-10-6-20 0-30 6 10 6 20 0 30z'/%3E%3Cpath d='M34 58c10-6 20-6 30 0-10 6-20 6-30 0z'/%3E%3Ccircle cx='60' cy='58' r='5'/%3E%3Cpath d='M196 168c5 8 5 16 0 24-5-8-5-16 0-24z'/%3E%3Cpath d='M216 186c-8 5-16 5-24 0 8-5 16-5 24 0z'/%3E%3Cpath d='M196 206c-5-8-5-16 0-24 5 8 5 16 0 24z'/%3E%3Cpath d='M176 186c8-5 16-5 24 0-8 5-16 5-24 0z'/%3E%3Ccircle cx='196' cy='186' r='4'/%3E%3C/g%3E%3C/svg%3E");
+}
+h1,h2,h3,.serif{font-family:Georgia,"Playfair Display","Times New Roman",serif;color:var(--marrom);line-height:1.15;font-weight:600}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.secao{padding:88px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--rosa-escuro)}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--rosa-profundo)}
+.titulo-secao{font-size:clamp(1.9rem,4vw,2.7rem);margin:14px 0 14px}
+.subtitulo{max-width:640px;font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;font-size:.98rem;transition:transform .18s ease,background .18s ease;border:1px solid transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn-whats{background:#25D366;color:#0B3D22}
+.btn-whats:hover{background:#1FB857}
+.btn-primario{background:var(--rosa-profundo);color:#fff}
+.btn-primario:hover{background:var(--rosa-escuro)}
+.btn-outline{border-color:var(--rosa-profundo);color:var(--rosa-escuro);background:transparent}
+.btn-outline:hover{background:#fff}
+
+/* faixa prévia */
+.faixa-previa{background:var(--marrom);color:var(--bege);text-align:center;padding:9px 16px;font-size:.8rem;letter-spacing:.04em}
+.faixa-previa strong{color:var(--rosa);text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;margin-right:8px}
+
+/* header */
+.header{position:sticky;top:0;z-index:50;background:rgba(251,243,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 24px;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-nome{font-family:Georgia,serif;font-size:1.45rem;color:var(--marrom);line-height:1}
+.logo-sub{font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--rosa-escuro);font-weight:700}
+.menu{display:flex;gap:30px;font-size:.95rem;font-weight:600}
+.menu a{padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover{color:var(--rosa-escuro);border-color:var(--rosa)}
+.header .btn{padding:11px 22px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:76px 0 92px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4rem);margin:18px 0 20px}
+.hero h1 em{font-style:italic;color:var(--rosa-escuro)}
+.hero p.lead{font-size:1.13rem;max-width:540px}
+.hero-acoes{display:flex;gap:14px;flex-wrap:wrap;margin:32px 0 34px}
+.selos{display:flex;gap:26px;flex-wrap:wrap;font-size:.92rem}
+.selos div strong{display:block;font-family:Georgia,serif;font-size:1.25rem;color:var(--marrom)}
+.estrelas{color:#E3A008;letter-spacing:2px}
+.hero-arte{position:relative}
+.arco{background:var(--bege);border:1px solid var(--linha);border-radius:240px 240px 24px 24px;padding:34px 30px 0;overflow:hidden;box-shadow:18px 18px 0 rgba(239,168,188,.45)}
+.arco svg{display:block;width:100%;height:auto}
+.arco-legenda{text-align:center;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rosa-escuro);padding:14px 0 20px;font-weight:700}
+.cartao-nota{position:absolute;left:-26px;bottom:76px;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:16px 20px;box-shadow:0 16px 34px rgba(43,33,31,.14)}
+.cartao-nota strong{font-family:Georgia,serif;font-size:1.6rem;color:var(--marrom)}
+.cartao-nota span{display:block;font-size:.82rem}
+.petala{position:absolute;pointer-events:none;opacity:.85;z-index:1}
+
+/* tratamentos */
+.fundo-branco{background:var(--branco)}
+.grade-tratamentos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.card-tratamento{border:1px solid var(--linha);border-radius:20px;padding:30px 28px;background:var(--bege-claro);transition:transform .18s ease,box-shadow .18s ease}
+.card-tratamento:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(201,111,132,.16)}
+.card-tratamento h3{font-size:1.3rem;margin:18px 0 8px}
+.card-tratamento p{font-size:.96rem}
+.card-tratamento a{display:inline-block;margin-top:16px;font-weight:700;color:var(--rosa-escuro);font-size:.92rem}
+.icone-circulo{width:56px;height:56px;border-radius:50%;background:#FBE3EA;display:flex;align-items:center;justify-content:center;color:var(--rosa-escuro)}
+
+/* humanizado */
+.humanizado{background:var(--marrom);color:var(--bege);position:relative;overflow:hidden}
+.humanizado h2{color:#fff}
+.humanizado .eyebrow{color:var(--rosa)}
+.humanizado-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative;z-index:2}
+.lista-cuidado{list-style:none;margin-top:26px;display:grid;gap:16px}
+.lista-cuidado li{display:flex;gap:14px;align-items:flex-start}
+.lista-cuidado .flor-mini{flex:none;margin-top:3px}
+.lista-cuidado strong{color:#fff}
+.citacao{border-left:3px solid var(--rosa);padding:6px 0 6px 24px;font-family:Georgia,serif;font-size:1.45rem;font-style:italic;color:#fff;line-height:1.45}
+.citacao small{display:block;margin-top:16px;font-family:"Segoe UI",system-ui,sans-serif;font-style:normal;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rosa)}
+
+/* odontopediatria + sobre */
+.duas-colunas{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.painel-suave{background:#FBE3EA;border:1px solid #F3CBD8;border-radius:24px;padding:40px;position:relative;overflow:hidden}
+.painel-suave h3{font-size:1.6rem;margin-bottom:12px}
+.retrato-placeholder{aspect-ratio:4/5;border-radius:200px 200px 20px 20px;background:var(--bege);border:1px dashed var(--rosa-profundo);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:30px;color:var(--rosa-escuro)}
+.retrato-placeholder span{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;max-width:220px}
+.assinatura{font-family:Georgia,serif;font-style:italic;font-size:1.5rem;color:var(--rosa-escuro);margin-top:22px}
+
+/* avaliações */
+.grade-avaliacoes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.card-avaliacao{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:30px}
+.card-avaliacao p{font-family:Georgia,serif;font-size:1.08rem;color:var(--marrom);margin:14px 0 18px;line-height:1.55}
+.card-avaliacao footer{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rosa-escuro);font-weight:700}
+.nota-exemplo{margin-top:22px;font-size:.88rem;font-style:italic}
+
+/* agendamento */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px}
+.passo{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px}
+.passo-num{font-family:Georgia,serif;font-size:2rem;color:var(--rosa-profundo)}
+.passo h3{font-size:1.12rem;margin:10px 0 8px}
+.passo p{font-size:.94rem}
+
+/* faq */
+.faq-lista{max-width:800px;margin:42px auto 0;display:grid;gap:14px}
+.faq-item{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:24px 28px}
+.faq-item h3{font-size:1.12rem;margin-bottom:8px}
+
+/* visite */
+.visite-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.card-info{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:32px}
+.card-info h3{font-size:1.25rem;margin-bottom:14px}
+.card-info ul{list-style:none;display:grid;gap:8px}
+.card-info li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed var(--linha);padding-bottom:8px}
+.cta-final{background:var(--rosa-profundo);color:#fff;border-radius:28px;padding:56px;text-align:center;position:relative;overflow:hidden}
+.cta-final h2{color:#fff;font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:14px}
+.cta-final p{max-width:560px;margin:0 auto 28px}
+
+/* footer */
+.footer{background:var(--marrom);color:var(--bege);padding:64px 0 34px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px}
+.footer h3{color:#fff;font-size:1.15rem;margin-bottom:16px}
+.footer ul{list-style:none;display:grid;gap:10px;font-size:.95rem}
+.footer a:hover{color:var(--rosa)}
+.footer-base{border-top:1px solid rgba(247,232,220,.18);margin-top:44px;padding-top:22px;font-size:.85rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.whats-flutuante{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(11,61,34,.35);transition:transform .18s ease}
+.whats-flutuante:hover{transform:scale(1.07)}
+.pagina-topo{padding:70px 0 10px}
+.pagina-topo h1{font-size:clamp(2.2rem,5vw,3.4rem);margin:16px 0 14px}
+
+@media(max-width:900px){
+  .menu{display:none}
+  .hero-grid,.humanizado-grid,.duas-colunas,.visite-grid{grid-template-columns:1fr}
+  .grade-tratamentos,.grade-avaliacoes{grid-template-columns:1fr 1fr}
+  .passos{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cartao-nota{left:12px}
+  .secao{padding:64px 0}
+}
+@media(max-width:560px){
+  .grade-tratamentos,.grade-avaliacoes,.passos{grid-template-columns:1fr}
+  .header .btn{display:none}
+  .hero{padding:48px 0 64px}
+  .cta-final{padding:40px 24px}
+  .selos{gap:18px}
+}
